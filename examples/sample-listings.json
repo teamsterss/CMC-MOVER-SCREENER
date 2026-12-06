@@ -1,0 +1,128 @@
+{
+  "status": {
+    "error_code": 0,
+    "credit_count": 1
+  },
+  "data": [
+    {
+      "cmc_rank": 1,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "quote": {
+        "USD": {
+          "price": 97412.0,
+          "percent_change_1h": 0.21000000000000002,
+          "percent_change_24h": 2.1,
+          "percent_change_7d": 5.4,
+          "volume_24h": 288303585425373.06,
+          "market_cap": 213820466331435.2
+        }
+      }
+    },
+    {
+      "cmc_rank": 2,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "quote": {
+        "USD": {
+          "price": 3412.0,
+          "percent_change_1h": -0.32,
+          "percent_change_24h": -3.2,
+          "percent_change_7d": -6.1,
+          "volume_24h": 4455864911434.408,
+          "market_cap": 4475561030531.249
+        }
+      }
+    },
+    {
+      "cmc_rank": 5,
+      "name": "Solana",
+      "symbol": "SOL",
+      "quote": {
+        "USD": {
+          "price": 214.5,
+          "percent_change_1h": 1.28,
+          "percent_change_24h": 12.8,
+          "percent_change_7d": 22.4,
+          "volume_24h": 75162525966.15224,
+          "market_cap": 203695711972.60074
+        }
+      }
+    },
+    {
+      "cmc_rank": 24,
+      "name": "Pepe",
+      "symbol": "PEPE",
+      "quote": {
+        "USD": {
+          "price": 1.92e-05,
+          "percent_change_1h": 3.46,
+          "percent_change_24h": 34.6,
+          "percent_change_7d": 41.2,
+          "volume_24h": 54709.30050275983,
+          "market_cap": 172652.75797690934
+        }
+      }
+    },
+    {
+      "cmc_rank": 14,
+      "name": "Chainlink",
+      "symbol": "LINK",
+      "quote": {
+        "USD": {
+          "price": 22.4,
+          "percent_change_1h": -0.89,
+          "percent_change_24h": -8.9,
+          "percent_change_7d": -12.3,
+          "volume_24h": 86334101274.65265,
+          "market_cap": 131005105921.41373
+        }
+      }
+    },
+    {
+      "cmc_rank": 21,
+      "name": "Sui",
+      "symbol": "SUI",
+      "quote": {
+        "USD": {
+          "price": 4.62,
+          "percent_change_1h": 1.8199999999999998,
+          "percent_change_24h": 18.2,
+          "percent_change_7d": 9.8,
+          "volume_24h": 13699802189.429724,
+          "market_cap": 19346552120.352337
+        }
+      }
+    },
+    {
+      "cmc_rank": 8,
+      "name": "Dogecoin",
+      "symbol": "DOGE",
+      "quote": {
+        "USD": {
+          "price": 0.321,
+          "percent_change_1h": -0.54,
+          "percent_change_24h": -5.4,
+          "percent_change_7d": 3.1,
+          "volume_24h": 709112728.1655377,
+          "market_cap": 607213683.1671286
+        }
+      }
+    },
+    {
+      "cmc_rank": 32,
+      "name": "Aptos",
+      "symbol": "APT",
+      "quote": {
+        "USD": {
+          "price": 8.94,
+          "percent_change_1h": 2.67,
+          "percent_change_24h": 26.7,
+          "percent_change_7d": -2.2,
+          "volume_24h": 3099345611.2066684,
+          "market_cap": 8834306727.318066
+        }
+      }
+    }
+  ]
+}
